@@ -33,7 +33,7 @@
     "@vercel/postgres": "^0.10.0",
     "ai": "^2.1.17",
     "clsx": "^1.2.1",
-    "date-fns": "^2.30.0",
+    "date-fns": "^4.4.0",
     "focus-trap-react": "^10.2.1",
     "framer-motion": "^10.12.18",
     "gray-matter": "^4.0.3",
